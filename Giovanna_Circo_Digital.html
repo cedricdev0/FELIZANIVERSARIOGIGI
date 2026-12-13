@@ -233,7 +233,7 @@
 
     <div class="ticker-wrap" aria-label="Aviso do circo">
       <div class="ticker" aria-hidden="true">
-        <span>ALERTA DE FESTA</span><span>HOJE A ESTRELA É A GIOVANNA</span><span>CONFETES EM NÍVEL MÁXIMO</span><span>ALERTA DE FESTA</span><span>HOJE A ESTRELA É A GIOVANNA</span><span>CONFETES EM NÍVEL MÁXIMO</span>
+        <span>ALERTA DE FESTA</span><span>HOJE A ESTRELA É A GIOVANNA</span><span>CONFETES EM NÍVEL MÁXIMO!!!!!</span><span>ALERTA DE FESTA</span><span>HOJE A ESTRELA É A GIOVANNA</span><span>CONFETES EM NÍVEL MÁXIMO!!!!!</span>
       </div>
     </div>
 
@@ -246,12 +246,12 @@
           <div class="hero-copy">
             <div class="eyebrow">O circo abriu os portões</div>
             <h1><span class="happy">Feliz</span> Aniversário,<br><span class="name">Giovanna!</span></h1>
-            <p class="hero-lede">Prepare-se para entrar em um episódio onde o brilho é infinito, o caos é <strong>100% festivo</strong> e a protagonista é você. Hoje o Circo Digital está todinho enfeitado para celebrar sua existência!</p>
+            <p class="hero-lede">Prepare-se para entrar em um episódio onde o brilho é infinito, o caos é <strong>100% festivo</strong> e a protagonista é vc. Hoje o Circo Digital está todinho enfeitado para celebrar vc!!! :D</p>
             <div class="button-row">
               <a class="btn btn-primary" href="#episodio">Entrar no episódio <span aria-hidden="true">➜</span></a>
               <button class="btn btn-secondary" id="chaosButton" type="button">Gerar caos feliz <span aria-hidden="true">⚡</span></button>
             </div>
-            <p class="micro-note">✧ Nenhum glitch é capaz de apagar o seu brilho. ✧</p>
+            <p class="micro-note">✧ Nenhuma abstração é capaz de apagar o seu brilho. ✧</p>
           </div>
           <div class="portrait-stage" aria-label="Retrato da Giovanna em destaque">
             <div class="portrait-halo" aria-hidden="true"></div>
@@ -278,9 +278,9 @@
         <div class="welcome-panel">
           <div class="welcome-copy">
             <span class="sticker">💌 mensagem especial desbloqueada</span>
-            <h3>Que seu novo ciclo seja tão incrível quanto você!</h3>
-            <p>Giovanna, que nunca faltem motivos para sorrir, sonhos enormes para perseguir e pessoas queridas para dividir os momentos bons. Que a vida te surpreenda com aventuras lindas, gargalhadas inesperadas e um montão de pequenas felicidades. Você merece um mundo inteiro de coisas boas — e hoje o circo inteiro está aqui para lembrar disso!</p>
-            <div class="signature">Com carinho, sua equipe de torcida 💗</div>
+            <h3>Que seu novo ciclo seja tão incrível quanto vc!</h3>
+            <p>Giovanna, que nunca faltem motivos para sorrir, sonhos enormes para perseguir e pessoas queridas para dividir os momentos bons. Que a vida te surpreenda com aventuras lindas, gargalhadas inesperadas e um montão de pequenas felicidades. vc merece um mundo inteiro de coisas boa!</p>
+            <div class="signature">Com carinho, João Cedric 💗</div>
             <button class="secret-star" type="button" data-secret="1" aria-label="Investigar estrelinha escondida" title="Uma estrelinha suspeita">✦</button>
           </div>
           <div class="welcome-art">
@@ -319,7 +319,7 @@
       <section class="finale" aria-labelledby="finale-title">
         <div class="eyebrow">O grande final está quase pronto</div>
         <h2 id="finale-title">Toda protagonista merece um final brilhante.</h2>
-        <p>Você já viu a mensagem, brincou na cabine e talvez tenha encontrado alguns segredos. Falta só uma coisa: abrir a surpresa preparada especialmente para você.</p>
+        <p>Vc já viu a mensagem, brincou na cabine e talvez tenha encontrado alguns segredos. Falta só uma coisa: abrir a surpresa preparada especialmente para vc.</p>
         <button class="btn" id="finalButton" type="button" disabled>Desbloquear surpresa final 🔒</button>
         <div class="unlock-hint" id="unlockHint">Encontre as 3 estrelinhas para abrir este presente.</div>
       </section>
@@ -346,11 +346,11 @@
       const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const compliments = [
         'ALERTA: seu nível de carisma ultrapassou os limites do servidor. ✨',
-        'Você tem energia de personagem principal — e nem precisa de roteiro. 🎬',
+        'vc tem energia de personagem principal — e nem precisa de roteiro. 🎬',
         'Seu sorriso deveria ser patrimônio oficial deste circo. 😄',
-        'Plot twist: o melhor presente do dia é ter você por perto. 💗',
-        'Você é edição limitada, item lendário, raridade máxima! 💎',
-        'Até os glitches ficam fofos quando você está por perto. 🪄',
+        'Plot twist: o melhor presente do dia é ter vc por perto. 💗',
+        'vc é edição limitada, item lendário, raridade máxima! 💎',
+        'Até os glitches ficam fofos quando vc está por perto. 🪄',
         'Atenção, plateia: uma pessoa incrível acaba de entrar no picadeiro! 🎉'
       ];
       const hints = [
@@ -414,7 +414,7 @@
         button.addEventListener('click', () => {
           const id = Number(button.dataset.secret);
           if (found.has(id)) {
-            openModal({ emoji: '✨', title: 'Essa estrela já é sua!', message: 'Você já descobriu esse segredinho. Continue explorando o circo!' });
+            openModal({ emoji: '✨', title: 'Essa estrela já é sua!', message: 'vc já descobriu esse segredinho. Continue explorando o circo!' });
             return;
           }
           found.add(id);
@@ -427,13 +427,13 @@
           const messages = [
             'Primeira estrela encontrada! A protagonista tem olhos atentos. ⭐',
             'Mais uma! O radar de fofura está funcionando perfeitamente. 💫',
-            'A última estrela apareceu! Você desbloqueou o nível secreto. 🌟'
+            'A última estrela apareceu! vc desbloqueou o nível secreto. 🌟'
           ];
           openModal({ emoji: '⭐', title: `${found.size} de 3 estrelinhas!`, message: messages[found.size - 1] });
           if (found.size === 3) {
             finalButton.disabled = false;
             finalButton.textContent = 'Abrir minha surpresa final 🎁';
-            unlockHint.textContent = 'ACESSO LIBERADO! O grande final está esperando por você. 💗';
+            unlockHint.textContent = 'ACESSO LIBERADO! O grande final está esperando por vc. 💗';
             burstConfetti(document.body, 80);
           }
         });
@@ -466,7 +466,7 @@
         openModal({
           emoji: '🎂💖',
           title: 'Feliz vida, Giovanna!',
-          message: 'Que você nunca perca sua imaginação, sua coragem de ser você e esse brilho que deixa tudo mais especial. Que o próximo capítulo venha recheado de amor, saúde, boas surpresas, sonhos realizados e momentos que virem memórias lindas. Você merece um universo todinho de felicidade. O circo te aplaude de pé!'
+          message: 'Que vc nunca perca sua imaginação, sua coragem de ser vc e esse brilho que deixa tudo mais especial. Continue sendo essa incrível menina que vc é. Que o próximo capítulo venha recheado de amor, saúde, boas surpresas, sonhos realizados e momentos que virem memórias lindas. vc merece um universo todinho de felicidade.'
         });
         burstConfetti(document.body, 110);
       });
